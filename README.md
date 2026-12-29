@@ -31,13 +31,13 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%239333F7&center=true&lines=Your+Friendly+Neighbourhood;Flutter+Developer;)](https://git.io/typing-svg)
 </h2>
 
-- 🎓 Sophomore at SRMIST Chennai, Pursuing B.Tech in CSE.
+- 🎓 Final-year student at SRMIST Chennai, Pursuing B.Tech in CSE.
 
 - 🌱 I’m currently learning **C**
 
 - 💬 Always up for engaging conversations on tech - let's connect!
 
-- 📄 Know about my experiences form [My Resume](https://drive.google.com/file/d/1I_gnTLoJK9DLcewJVIv8CZve6m5IQU8I/view?usp=drive_link)
+- 📄 Know about my experiences from [My Resume](https://github.com/AmanKRoy/AmanKRoy/blob/main/Aman_Kumar_Resume.pdf)
 
 - ⚡ Fun fact: I am head of the dostoevsky Fan Club !!
 
