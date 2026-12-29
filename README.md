@@ -13,9 +13,6 @@
 <a href="https://www.instagram.com/_aman.k.roy_/" target="_blank">
     <img src="./images/ig.png" height="30px">
 </a>
-<a href="https://x.com/Aman_K_Roy" target="_blank">
-    <img src="./x.png" height="30px">
-</a>
 <a href="https://linktr.ee/AmanKRoy" target="_blank">
     <img src="./images/linktree.png" height="28px">
 </a>
