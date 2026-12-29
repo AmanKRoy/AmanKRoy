@@ -37,7 +37,7 @@
 
 - 💬 Always up for engaging conversations on tech - let's connect!
 
-- 📄 Know about my experiences from [My Resume](https://github.com/AmanKRoy/AmanKRoy/blob/main/Aman_Kumar_Resume.pdf)
+- 📄 Know about my experiences from [My Resume](https://amankroy.github.io/AmanKRoy/Aman_Kumar_Resume.pdf)
 
 - ⚡ Fun fact: I am head of the dostoevsky Fan Club !!
 
