@@ -7,9 +7,6 @@
 <a href="https://github.com/AmanKRoy" target="_blank">
     <img src="./images/github.png" height="30px">
 </a>
-<a href="https://www.linkedin.com/in/amankroy/" target="_blank">
-    <img src="./images/linkedin.png" height="30px">
-</a>
 <a href="https://www.hackerrank.com/profile/ak2618" target="_blank">
     <img src="./images/hackerRank.png" height="30px">
 </a>
